@@ -11,3 +11,7 @@ def menor(A, B, C):
 # retorna suma
 def suma (a,b):
 	return a+b
+
+#retorna una resta
+def resta (a,b):
+	return a-b
